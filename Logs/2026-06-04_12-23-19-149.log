@@ -1,0 +1,13 @@
+﻿LOG 2026/06/04
+Save Path: C:\Users\ithuj\Documents\mVd603\Logs
+Task Start: 2026/06/04 12:23:19
+Task CommandLine: .\N_m3u8DL-CLI.exe https://surrit.com/bb896c92-963e-4135-a933-7f23b71c109b/842x480/video.m3u8 --workDir C:\Users\ithuj\Downloads\missav\oksn-335 --saveName oksn-335 --headers "User-Agent:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36|Referer:https://missav.ai/dm32/oksn-335|Origin:https://missav.ai" --maxThreads 16
+
+12:23:19.150 / (NORMAL) 开始解析 https://surrit.com/bb896c92-963e-4135-a933-7f23b71c109b/842x480/video.m3u8
+12:23:19.153 / (NORMAL) ServicePointManager 不支持具有 socks5 方案的代理。
+12:23:19.153 / (ERROR) ServicePointManager 不支持具有 socks5 方案的代理。
+12:23:20.157 / (NORMAL) ServicePointManager 不支持具有 socks5 方案的代理。
+12:23:20.158 / (ERROR) ServicePointManager 不支持具有 socks5 方案的代理。
+12:23:20.639 / (NORMAL) 强制退出: Ctrl+C
+
+Task End: 2026/06/04 12:23:20

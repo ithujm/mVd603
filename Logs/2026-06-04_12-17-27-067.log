@@ -1,0 +1,16 @@
+﻿LOG 2026/06/04
+Save Path: C:\Users\ithuj\Documents\mVd603\Logs
+Task Start: 2026/06/04 12:17:27
+Task CommandLine: .\N_m3u8DL-CLI.exe https://surrit.com/0605e68f-f3e2-4fbe-975c-8991e4d57976/1280x720/video.m3u8 --workDir C:\Users\ithuj\Downloads\missav\oksn-341 --saveName oksn-341 --headers "User-Agent:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36|Referer:https://missav.ai/dm23/oksn-341|Origin:https://missav.ai" --maxThreads 16
+
+12:17:27.068 / (NORMAL) 开始解析 https://surrit.com/0605e68f-f3e2-4fbe-975c-8991e4d57976/1280x720/video.m3u8
+12:17:27.069 / (NORMAL) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:27.070 / (ERROR) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:28.078 / (NORMAL) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:28.079 / (ERROR) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:29.087 / (NORMAL) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:29.088 / (ERROR) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:30.104 / (NORMAL) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:30.104 / (ERROR) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:31.113 / (NORMAL) ServicePointManager 不支持具有 socks5 方案的代理。
+12:17:31.113 / (ERROR) ServicePointManager 不支持具有 socks5 方案的代理。
